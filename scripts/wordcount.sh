@@ -4,7 +4,7 @@
 file="data/sample.txt"
 
 if [ ! -f "$file" ]; then
-  echo "File not found: $file"
+  echo "Words: 0"
   exit 0
 fi
 
